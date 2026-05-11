@@ -1,0 +1,9 @@
+project:
+  name: TE_SI_Minimal_Baseline
+
+data:
+  root: ../product_family_data
+
+outputs:
+  root: outputs
+
